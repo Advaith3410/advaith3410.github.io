@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advaith Aditya, Engineering Portfolio</title>
+<meta name="claude:search" content="A student engineering portfolio website with an about section, a readable resume, project cards with captioned photos of VEX robots and prototypes, and future goals. It looks like a clean personal site with a purple header band and an orange accent. Also called a digital portfolio or engineering resume site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121016);--ink:light-dark(#18151f,#efeaf6);--soft:light-dark(#5d5868,#b6aec4);--line:light-dark(#e6e1ee,#2d2836);--band:light-dark(#3f2585,#2a1a5c);--tint:light-dark(#f4f0fb,#1b1724);--acc:light-dark(#d9480f,#ff7a3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.1;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:19px}
+a{color:var(--acc)}img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+figcaption{font-size:13px;color:var(--soft);margin-top:6px}
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:8px}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;align-items:center;height:58px;overflow-x:auto}
+nav b{font-family:Archivo;margin-right:auto;white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none;font-size:15px;white-space:nowrap}
+nav a:hover{color:var(--acc)}
+</style>
+<nav><div class="wrap"><b>Advaith Aditya</b><a href="#about">About</a><a href="#resume">Resume</a><a href="#projects">Projects</a><a href="#goals">Goals</a><a href="#case-study">Case study</a></div></nav>
+
+<style>
+.hero{background:var(--band);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding-top:56px;padding-bottom:56px}
+.avatar{width:84px;height:84px;border-radius:50%;background:#fff;color:var(--band);display:grid;place-items:center;font:800 30px Archivo;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,6vw,54px)}
+.hero p{font-size:18px;max-width:34em;color:#e9e3f7}
+.hero figure{margin:0}.hero img{border-radius:12px;aspect-ratio:4/5;object-fit:cover;width:100%;max-height:520px}
+.hero figcaption{color:#cfc4ea}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero img{max-height:380px}}
+</style>
+<header class="hero"><div class="wrap">
+<div>
+<div class="avatar" aria-hidden="true">AA</div>
+<h1>Advaith Aditya</h1>
+<p>I'm a junior at Amador Valley High School who likes building things that move, from VEX robots to 3D printed parts for our FTC robot. This semester in Principles of Engineering (POE) I worked on gear trains, winches, latches and a real lab problem from Clorox, and I got better at turning a rough idea into a tested prototype.</p>
+<p style="margin:26px 0"><a class="btn" href="#case-study">Featured case study: Clorox beaker holder</a></p>
+</div>
+<figure><img src="img/tractor.jpg" alt="VEX tractor with a gutted desktop PC case full of weights mounted on the chassis"><figcaption>Our Top Gear tug of war tractor, loaded with about 6 kg of ballast inside an old PC case.</figcaption></figure>
+</div></header>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+.chips li{background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+</style>
+<section id="about"><div class="wrap two">
+<div>
+<h2>About me</h2>
+<p>I've been on VEX V5 teams since 2017 and have been to the VEX World Championship. At school I'm the Designer in Residence for our fab lab. This year I started an FTC (FIRST Tech Challenge) team as a chapter of Amador Valley Engineering, and I'm on the electro-mechanical team of the Amador UAVs and Botz.</p>
+</div>
+<div>
+<h3>Interests</h3>
+<ul class="chips"><li>Robotics</li><li>Mechanical design</li><li>3D printing</li><li>Drones</li><li>Teaching kids robotics</li></ul>
+<h3 style="margin-top:24px">Strengths</h3>
+<ul class="chips"><li>Coming up with mechanism ideas</li><li>CAD (Computer-Aided Design)</li><li>Prototyping with VEX</li><li>Leading a build team</li></ul>
+</div>
+</div></section>
+
+<style>
+.res{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px}
+.res h3{border-bottom:2px solid var(--acc);padding-bottom:4px;margin-top:22px}
+.res ul{padding-left:18px;margin:6px 0}.res li{margin:4px 0}
+.job{margin:14px 0}.job b{display:block}.job span{color:var(--soft);font-size:14px}
+@media(max-width:760px){.res{grid-template-columns:1fr}}
+</style>
+<section id="resume"><div class="wrap">
+<h2>Resume</h2>
+<div class="res">
+<div>
+<h3>Education</h3>
+<p><b>Amador Valley High School</b><br>Pleasanton, CA. Junior.</p>
+<p>Engineering courses: Introduction to Engineering Design (IED) and Honors Principles of Engineering (POE), both from Project Lead The Way (PLTW).</p>
+<h3>Skills</h3>
+<ul>
+<li>CAD in SolidWorks and Onshape</li>
+<li>3D printing on Bambu Lab and Prusa Printers</li>
+<li>Fabrication with VEX V5 metal, CNC and shop saws</li>
+<li>Testing with repeated trials and logged data</li>
+<li>Data analysis in spreadsheets (torque, power, efficiency)</li>
+<li>VEXcode Python, Java Script, Python</li>
+<li>Engineering notebooks, sketches and dimensioned drawings</li>
+<li>Teamwork and leading build teams</li>
+</ul>
+</div>
+<div>
+<h3>Engineering experience</h3>
+<div class="job"><b>Designer in Residence, Amador Valley Fab Lab</b><span>2026 to now</span><ul><li>Chosen by the engineering teachers to run and maintain the lab's 3D printers.</li><li>Trained for supervised use of the CNC and industrial saws in the engineering garage.</li></ul></div>
+<div class="job"><b>Founder, Amador Valley Engineering FTC team</b><span>2026 to now</span><ul><li>Started a FIRST Tech Challenge chapter with 22 members.</li><li>Got donated REV robot parts from two other high schools and ran sponsorship outreach to companies.</li><li>Designed and built a mecanum drivetrain with 3D printed parts.</li></ul></div>
+<div class="job"><b>Team Captain, VEX V5 Robotics</b><span>2022 to now</span><ul><li>Led the team's design and build, and qualified for the VEX World Championship.</li></ul></div>
+<div class="job"><b>Electro-mechanical team, Amador UAV Club</b><span>2026 to now</span><ul><li>Working on the payload delivery system for the AUVSI SUAS drone competition, designed in SolidWorks.</li></ul></div>
+<h3>Leadership and service</h3>
+<ul>
+<li>Elevate Robotics, a registered nonprofit where we teach younger kids to build with metal VEX parts</li>
+<li>Founder, Amador Valley FTC</li>
+<li>Member, AV Botz (RoboSub underwater robotics)</li>
+<li>Member, Technology Student Association (TSA)</li>
+<li>Scouts BSA Troop 908, past patrol leader and quartermaster, Eagle Scout</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<style>
+#projects{background:var(--tint)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:24px;margin-top:28px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card figure{margin:0}.card img,.card svg{width:100%;aspect-ratio:4/3;object-fit:cover;background:#ddd}
+.card figcaption{padding:0 16px}
+.card>div{padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card img.fit{object-fit:contain;background:#fff}
+.card h3{margin:0}.card p{margin:0;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-size:13px;border:1px solid var(--line);border-radius:6px;padding:2px 8px;color:var(--soft)}
+.feat{border:2px solid var(--acc)}
+.feat .flag{align-self:flex-start;background:var(--acc);color:#fff;font-size:13px;font-weight:600;border-radius:6px;padding:2px 8px}
+</style>
+<section id="projects"><div class="wrap">
+<h2>POE projects, fall 2026</h2>
+<p style="color:var(--soft);max-width:44em">Every project this semester was a team project. Each card says what I personally did.</p>
+<div class="cards">
+
+<article class="card feat"><figure><img class="fit" src="img/clorox-cad.jpg" alt="CAD render of a 3D printed beaker holder holding three bucket sizes"><figcaption>My 3D printed holder design, shown holding all three bucket sizes.</figcaption></figure><div>
+<span class="flag">Featured case study</span>
+<h3>Clorox Engineering Challenge</h3>
+<p>A real problem from a Clorox lab: hold three sizes of mixing bucket under a high-speed mixer so they stay put but can still be turned. Our team went from adjustable rails to a peg design, and I modeled the wheels and the final 3D printed holder in CAD.</p>
+<p><a href="#case-study">Read the full case study</a></p>
+<div class="tags"><span>CAD</span><span>3D printing</span><span>Decision matrix</span><span>Constraints</span></div>
+</div></article>
+
+<article class="card"><figure><img src="img/tractor-gearbox.jpg" alt="VEX gearbox with a large green gear driving the wheel"><figcaption>Our drive gearbox, the same on both sides.</figcaption></figure><div>
+<h3>Top Gear tractor challenge</h3>
+<p>We built a VEX tractor for tug of war and geared it for torque instead of speed. I came up with the idea to use a gutted PC case as a weight box and a snail cam wheel lock. The extra normal force gave us the traction to beat the team that went on to win.</p>
+<div class="tags"><span>Gear ratios</span><span>Torque</span><span>Friction</span><span>Testing</span></div>
+</div></article>
+
+<article class="card"><figure><img src="img/winch.jpg" alt="Top view of a VEX winch with a motor driving a gear train to a winding wheel"><figcaption>Top view of our winch, with a gear train in place of a direct drive.</figcaption></figure><div>
+<h3>Winch retrofit challenge</h3>
+<p>We tested whether a bigger winding wheel makes a better winch, running 5 trials per condition and working out efficiency for each one. Our team used a gear train when most groups didn't. I found out that weak or low-charge motors were throwing off our results, so now I test motors before a final run.</p>
+<div class="tags"><span>Mechanical efficiency</span><span>Work and power</span><span>Data analysis</span></div>
+</div></article>
+
+<article class="card"><figure><img src="img/latch.jpg" alt="VEX latch built on a base plate with a gear and sliding arm"><figcaption>The latch our team built from my design.</figcaption></figure><div>
+<h3>Latch design challenge</h3>
+<p>We had to design a latch that used as many types of motion as possible. My sketch was picked as the main design, using a gear and rack to turn rotary motion into reciprocating motion. It worked in 10 out of 10 test cycles, and we then improved another group's latch by adding an axle lock.</p>
+<div class="tags"><span>Types of motion</span><span>Sketching</span><span>Iteration</span></div>
+</div></article>
+
+<article class="card"><figure><img src="img/reverse-engineering.jpg" alt="All the parts of a disassembled VEX hydraulic claw laid out on a table"><figcaption>The parts layout after we took the hydraulic claw apart.</figcaption></figure><div>
+<h3>Intro to VEX 1: reverse engineering</h3>
+<p>We took apart an old student-built hydraulic claw backpack and documented how it worked. We measured it, sketched it, and sorted every part into structure, hardware, motion and electronics. It was my first look at how syringes and tubing can move a VEX arm.</p>
+<div class="tags"><span>Reverse engineering</span><span>Hydraulics</span><span>Documentation</span></div>
+</div></article>
+
+<article class="card"><figure><svg viewBox="0 0 400 300" role="img" aria-label="Diagram of a motor driving a small gear that turns a larger gear"><rect width="400" height="300" fill="#f4f0fb"/><rect x="40" y="110" width="70" height="80" rx="8" fill="#3f2585"/><text x="75" y="155" fill="#fff" font-family="Inter,sans-serif" font-size="15" text-anchor="middle">Motor</text><line x1="110" y1="150" x2="150" y2="150" stroke="#18151f" stroke-width="6"/><circle cx="180" cy="150" r="32" fill="none" stroke="#d9480f" stroke-width="10" stroke-dasharray="6 5"/><circle cx="275" cy="150" r="62" fill="none" stroke="#18151f" stroke-width="10" stroke-dasharray="6 5"/><text x="180" y="210" font-family="Inter,sans-serif" font-size="14" text-anchor="middle" fill="#18151f">Driver</text><text x="275" y="235" font-family="Inter,sans-serif" font-size="14" text-anchor="middle" fill="#18151f">Driven</text></svg><figcaption>Diagram of the motor-driven gear system we built.</figcaption></figure><div>
+<h3>Intro to VEX 2: building fundamentals</h3>
+<p>We built four small systems: a motor-driven gear train, a hand-crank gear train and two mechanisms from the VEX build guide. It taught us why shafts need support in two places and how spacers and collars keep gears lined up. Our team got full marks.</p>
+<div class="tags"><span>Gears</span><span>Shaft support</span><span>Troubleshooting</span></div>
+</div></article>
+
+<article class="card"><figure><svg viewBox="0 0 400 300" role="img" aria-label="Diagram of a robot body moving on legs driven by two motors"><rect width="400" height="300" fill="#f4f0fb"/><rect x="110" y="90" width="180" height="60" rx="10" fill="#3f2585"/><text x="200" y="126" fill="#fff" font-family="Inter,sans-serif" font-size="15" text-anchor="middle">VEX V5 robot</text><g stroke="#18151f" stroke-width="8" stroke-linecap="round"><line x1="140" y1="150" x2="120" y2="230"/><line x1="170" y1="150" x2="190" y2="230"/><line x1="230" y1="150" x2="210" y2="230"/><line x1="260" y1="150" x2="280" y2="230"/></g><circle cx="140" cy="150" r="9" fill="#d9480f"/><circle cx="260" cy="150" r="9" fill="#d9480f"/><text x="200" y="270" font-family="Inter,sans-serif" font-size="14" text-anchor="middle" fill="#18151f">Motors in ports 1 and 2 drive the legs</text></svg><figcaption>Diagram of the idea: legs instead of wheels.</figcaption></figure><div>
+<h3>Silly Walks: animal edition</h3>
+<p>We studied how a real land animal moves and built a VEX V5 robot that walks like it without any wheels. We ran at least 3 trials, changed one thing at a time and logged each change, and recorded a short vlog after each build day.</p>
+<div class="tags"><span>Linkages</span><span>Machine control</span><span>Coding</span></div>
+</div></article>
+
+</div>
+</div></section>
+
+<style>
+.goals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.goals div{border-top:3px solid var(--band);padding-top:12px}
+.may{margin-top:32px;background:var(--band);color:#fff;border-radius:12px;padding:22px 24px}
+.may h3{color:#fff}
+@media(max-width:760px){.goals{grid-template-columns:1fr}}
+</style>
+<section id="goals"><div class="wrap">
+<h2>Goals</h2>
+<div class="goals">
+<div><h3>Fields I'm curious about</h3><p>Mechanical engineering and robotics first. Working on drones in the UAV Club also got me interested in aerospace.</p></div>
+<div><h3>Careers</h3><p>A mechanical or robotics design engineer who gets to CAD a part, build it and test it, not only one of those.</p></div>
+<div><h3>College and training</h3><p>I want to study mechanical or aerospace engineering at a college with hands-on project teams. Until then I'm getting more shop training in our fab lab and engineering garage.</p></div>
+</div>
+<div class="may"><h3>What I'll add by May</h3><p>A full build log of our FTC robot: the CAD, the 3D printed parts, test results and how we did at competition.</p></div>
+</div></section>
+
+<div class="cs"><style>
+#case-study~section .two,.cs-hero .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:start}
+.cs img{border-radius:10px}.cs figure{margin:0}.cs p{max-width:44em}
+@media(max-width:760px){.cs .two{grid-template-columns:1fr}}
+</style>
+
+
+
+<section id="case-study" class="cs-hero" style="border-top:0"><div class="wrap">
+<p style="margin:0 0 8px;color:#cfc4ea">Featured case study, Honors POE (Principles of Engineering)</p>
+<h1>A beaker holder for Clorox that fits three bucket sizes</h1>
+<p>Clorox's mixing team stirs thick liquids with an overhead mixer, and plastic beakers have wobbled and broken. Our team designed a holder that keeps three bucket sizes in place, puts the mixer shaft exactly where it needs to be, and still lets the bucket be turned.</p>
+<ul class="facts"><li><b>3</b>bucket sizes</li><li><b>4</b>concepts scored</li><li><b>18 / 20</b>top decision matrix score</li><li><b>under 30 cm</b>height limit met</li></ul>
+<figure><img src="img/clorox-cad.jpg" alt="CAD render of the holder holding small, medium and large buckets under a mixer shaft"><figcaption>My CAD model of the 3D printed holder at each bucket size, with the mixer shaft and stand column.</figcaption></figure>
+</div></section>
+
+<section><div class="wrap two">
+<div>
+<h2>Challenge and my role</h2>
+<p>Clorox engineers wrote three real problems, and our team of four (Logan, Suhas, Xavi and me) picked the adjustable beaker holder. We skipped the capping tool because it felt too simple, and our idea for the robot tool changer didn't fit its constraints.</p>
+<h3>Constraints</h3>
+<p>The holder had to hold small, medium and large buckets (small and medium first), put the mixer shaft half a bucket radius off center, stay under a 30 cm height limit to clear a snorkel, fit on the mixer's 33 by 38.5 cm base plate, and let the bucket turn in a controlled way and then lock.</p>
+<h3>What I owned</h3>
+<p>On our team plan I was in charge of modeling the drive wheel in CAD (Computer-Aided Design) for the first prototype. After the team moved to a peg-based design, I took the final version into CAD and 3D printed it in ASA and TPU on my Bambu Lab P1S so that every part fit on the print bed.</p>
+</div>
+<figure><img src="img/clorox-sketch.jpg" alt="Isometric pencil sketch of the holder with dimensions in centimeters"><figcaption>Team isometric sketch of an early concept, with dimensions in centimeters.</figcaption></figure>
+</div></section>
+
+<style>
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin:24px 0}
+.nums div{background:var(--tint);border:1px solid var(--line);border-radius:10px;padding:16px}
+.nums b{display:block;font:800 30px Archivo;color:var(--acc)}
+table{border-collapse:collapse;width:100%;font-size:15px;margin-top:10px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:600}
+.scroll{overflow-x:auto}
+</style>
+<section style="background:var(--tint)"><div class="wrap">
+<h2>Engineering concepts</h2>
+<p>Most of this project came down to geometry, friction and staying inside the height budget. These are the numbers that drove the design.</p>
+<div class="nums">
+<div><b>R / 2</b>The bucket center has to sit half its rim radius from the shaft, so the offset changes with each size: 40, 55 and 75 mm.</div>
+<div><b>4.1°</b>All three buckets taper at about the same wall angle, so one jaw face angle can grip every size.</div>
+<div><b>2 cm</b>The medium bucket is 27.75 cm tall, so only about 2 cm is left under it before the 30 cm limit.</div>
+<div><b>τ = ⅔ μmgr</b>Friction torque from the bucket's weight decides how hard it is to turn and how well it stays still.</div>
+</div>
+<div class="scroll"><table>
+<thead><tr><th>Bucket</th><th>Base / rim diameter</th><th>Volume to brim</th><th>Fill at stated mass</th><th>Shaft offset</th></tr></thead>
+<tbody>
+<tr><td>Small (2 L beaker)</td><td>13.25 / 16 cm</td><td>3.24 L</td><td>about 62%</td><td>40 mm</td></tr>
+<tr><td>Medium (8 qt)</td><td>18 / 22 cm</td><td>8.75 L</td><td>about 46%</td><td>55 mm</td></tr>
+<tr><td>Large (pail)</td><td>26 / 30 cm</td><td>17.27 L</td><td>about 46%</td><td>75 mm</td></tr>
+</tbody></table></div>
+<figcaption>Volumes use the frustum formula V = πh/3 (R² + Rr + r²), with 1 kg per liter of liquid.</figcaption>
+</div></section>
+
+<style>
+.bars{display:grid;gap:10px;margin:18px 0}
+.bar{display:grid;grid-template-columns:9em minmax(0,1fr) 3em;gap:12px;align-items:center;font-size:15px}
+.bar i{display:block;height:22px;border-radius:5px;background:var(--line)}
+.bar i.win{background:var(--acc)}
+</style>
+<section><div class="wrap">
+<h2>Evidence and results</h2>
+<div class="two">
+<div>
+<h3>Decision matrix</h3>
+<p>We scored four concepts on fitting all sizes, allowing movement, stability and simplicity, each out of 5.</p>
+<div class="bars">
+<div class="bar"><span>Adjustable rails</span><i class="win" style="width:90%"></i><b>18</b></div>
+<div class="bar"><span>Concept 2</span><i style="width:80%"></i><b>16</b></div>
+<div class="bar"><span>Concept 3</span><i style="width:75%"></i><b>15</b></div>
+<div class="bar"><span>Concept 4</span><i style="width:50%"></i><b>10</b></div>
+</div>
+<figcaption>Bar length is the total score out of 20.</figcaption>
+<h3 style="margin-top:28px">First prototype</h3>
+<p>Our first build used VEX rails that slide in to fit any bucket, with servo-driven wheels on each rail to turn it. Testing showed the rails slid out while holding the bucket, so the design needed a lock.</p>
+</div>
+<div class="two">
+<figure><img src="img/clorox-rails.jpg" alt="VEX frame with four sliding rails, each ending in a servo and a small wheel"><figcaption>Prototype 1: four sliding rails with servo wheels.</figcaption></figure>
+<figure><img src="img/clorox-prototype.jpg" alt="The rail prototype holding a cardboard test bucket"><figcaption>Testing the rails on a stand-in bucket.</figcaption></figure>
+</div>
+</div>
+
+<div class="two" style="margin-top:40px">
+<div>
+<h3>How the design changed</h3>
+<p>Our idea started from a wood clamp, where jaws slide along a rail until they touch the object. The rail prototype proved the idea but needed a lock, so the final design uses pegs that sit exactly where the jaws should stop for each bucket size. Changing sizes means moving the pegs to the holes marked S, M or L.</p>
+<p>In CAD I checked every size for collisions, confirmed the offsets were exactly 40, 55 and 75 mm, and kept the stack under the bucket to 16.5 mm so the rims land at 20.9, 29.4 and 29.65 cm, all under the 30 cm limit.</p>
+</div>
+<figure><img src="img/clorox-drawing.jpg" alt="Dimensioned engineering drawing sheet of the holder layout with title block"><figcaption>Dimensioned drawing of the final layout, one of four sheets.</figcaption></figure>
+</div>
+
+<div class="two" style="margin-top:40px">
+<figure><img src="img/clorox-cutaway.jpg" alt="Cutaway view of a jaw sliding in a dovetail track with a knob screw"><figcaption>Cutaway of a jaw in its track, before and after locking.</figcaption></figure>
+<figure><img src="img/clorox-plan.jpg" alt="Handwritten team build plan with tasks, hours and cost"><figcaption>Our build plan: I modeled the wheel in CAD on day one. Plan total was 9.5 hours and $0.40 in parts.</figcaption></figure>
+</div>
+</div></section>
+
+<style>
+.skills{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+.skills li{background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
+</style>
+<section style="background:var(--tint)"><div class="wrap two">
+<div>
+<h2>Skills I used</h2>
+<ul class="skills"><li>CAD modeling</li><li>Collision checking</li><li>Dimensioned drawings</li><li>3D printing (ASA and TPU)</li><li>VEX prototyping</li><li>Decision matrix</li><li>Frustum volume and offset calculations</li><li>Working within constraints</li><li>Team planning</li></ul>
+</div>
+<div>
+<h2>Impact and next time</h2>
+<p>If I did this again, I would test the turning and locking much earlier. Our design fit every bucket size in CAD, but turning the bucket every few seconds, the way the lab does it, needed a faster lock than what we had. I would also measure the real buckets and the snorkel height before designing around them, since the large bucket only clears the limit by a few millimeters.</p>
+<p>This project changed how I see engineering. A real client doesn't care how cool the mechanism looks, only whether it meets every constraint, and I learned to check each one with numbers before I build.</p>
+</div>
+</div></section>
+
+</div>
+<style>
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--soft);font-size:14px}
+</style>
+<footer><div class="wrap">Advaith Aditya. Engineering portfolio, version 1, December 2026. Built for Honors POE at Amador Valley High School.</div></footer>
+
+
+<style>
+#edbar{position:fixed;right:16px;bottom:16px;z-index:50;display:none;gap:8px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px;box-shadow:0 6px 24px rgba(0,0,0,.18);font:600 15px Inter,sans-serif}
+#edbar button{min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--tint);color:var(--ink);font:inherit;cursor:pointer}
+#edbar button.go{background:var(--acc);color:#fff;border-color:var(--acc)}
+#edbar span{align-self:center;color:var(--soft);font-weight:400;font-size:14px;padding:0 6px}
+body.editing [contenteditable]{outline:1px dashed var(--acc);outline-offset:2px;cursor:text}
+body.editing img{cursor:pointer;outline:3px dashed var(--acc);outline-offset:-3px}
+.edx{position:absolute;top:8px;right:8px;z-index:3;min-height:36px;padding:0 12px;border-radius:8px;border:0;background:#b00020;color:#fff;font:600 13px Inter,sans-serif;cursor:pointer}
+.card{position:relative}
+</style>
+<div id="edbar"><span id="edmsg"></span><button id="edit" type="button">Edit page</button><button id="addcard" type="button" hidden>Add project card</button><button id="cancel" type="button" hidden>Cancel</button><button id="save" class="go" type="button" hidden>Save</button></div>
+<input id="edfile" type="file" accept="image/*" hidden>
+<script>
+{
+const $=id=>document.getElementById(id);
+const sel='h1,h2,h3,p,li,figcaption,td,th,.tags span,.bar span,.bar b,.flag,.avatar,footer .wrap,nav b';
+let art=null,img=null;
+const btns=on=>{$('edit').hidden=on;['save','cancel','addcard'].forEach(i=>$(i).hidden=!on)};
+const addX=card=>{const x=document.createElement('button');x.className='edx';x.type='button';x.textContent='Remove card';x.onclick=e=>{e.preventDefault();if(card.parentNode)card.remove()};card.prepend(x)};
+function start(){document.body.classList.add('editing');document.querySelectorAll(sel).forEach(e=>e.setAttribute('contenteditable','true'));document.querySelectorAll('.card').forEach(addX);btns(true);$('edmsg').textContent='Click text to change it, click a photo to swap it'}
+$('edit').onclick=start;
+$('cancel').onclick=()=>location.reload();
+$('addcard').onclick=()=>{const cards=document.querySelector('.cards');const last=cards.querySelector('.card:last-child');if(!last)return;const c=last.cloneNode(true);c.classList.remove('feat');c.querySelectorAll('.edx,.flag').forEach(e=>e.remove());c.querySelector('h3').textContent='New project';c.querySelectorAll('p').forEach(p=>p.textContent='Write two or three sentences about the project and what you did.');cards.append(c);addX(c);c.scrollIntoView({block:'center'})};
+document.addEventListener('click',e=>{if(!document.body.classList.contains('editing'))return;const t=e.target.closest('img,svg');if(t&&!t.closest('#edbar')){e.preventDefault();img=t;$('edfile').value='';$('edfile').click()}else if(e.target.closest('a')&&e.target.closest('[contenteditable]')){e.preventDefault()}},true);
+$('edfile').onchange=async()=>{const f=$('edfile').files[0];if(!f||!img)return;try{const bm=await createImageBitmap(f);const k=Math.min(1,1200/Math.max(bm.width,bm.height));const c=document.createElement('canvas');c.width=Math.round(bm.width*k);c.height=Math.round(bm.height*k);c.getContext('2d').drawImage(bm,0,0,c.width,c.height);const url=c.toDataURL('image/jpeg',.82);let el=img;if(el.tagName.toLowerCase()==='svg'){const n=document.createElement('img');n.alt=el.getAttribute('aria-label')||'Project photo';el.replaceWith(n);el=n}el.src=url;el.removeAttribute('srcset')}catch(err){$('edmsg').textContent='That image could not be read, try a JPG or PNG'}};
+$('save').onclick=async()=>{if(!art)return;$('save').disabled=true;$('edmsg').textContent='Saving...';const d=document.documentElement.cloneNode(true);d.querySelectorAll('[contenteditable]').forEach(e=>e.removeAttribute('contenteditable'));d.querySelectorAll('.edx').forEach(e=>e.remove());const b=d.querySelector('body');b.classList.remove('editing');if(!b.className)b.removeAttribute('class');const bar=d.querySelector('#edbar');bar.removeAttribute('style');bar.querySelector('#edmsg').textContent='';bar.querySelectorAll('button').forEach(x=>{x.removeAttribute('disabled');x.hidden=x.id!=='edit'});try{await art.publish('<!DOCTYPE html>\n'+d.outerHTML)}catch(err){$('save').disabled=false;$('edmsg').textContent=String(err&&err.message||err).includes('conflict')?'Someone saved first, reloading':'Could not save, you may not have edit access'}};
+(async()=>{try{art=await window.claude?.use?.('artifact')}catch(e){art=null}if(art)$('edbar').style.display='flex'})();
+}
+</script>
+</body>
+</html>
